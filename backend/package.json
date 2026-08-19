@@ -1,0 +1,17 @@
+{
+  "name": "smart-irrigation-backend",
+  "version": "1.0.0",
+  "description": "Backend cho hệ thống tưới cây tự động (ESP32 + Blynk + Web Dashboard)",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning src/server.js",
+    "dev": "node --watch --disable-warning=ExperimentalWarning src/server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "express-rate-limit": "^8.6.2",
+    "ws": "^8.18.0"
+  }
+}
